@@ -696,6 +696,10 @@ section {
     margin-top: 1.5rem;
 }
 
+.project-buttons-stack {
+    flex-direction: column;
+}
+
 .project-buttons .btn {
     flex: 1;
     justify-content: center;
