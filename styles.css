@@ -844,7 +844,7 @@ section {
 .timeline-content {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(150px, 0.24fr) minmax(0, 1fr);
+    grid-template-columns: minmax(190px, 0.26fr) minmax(0, 1fr);
     grid-template-areas:
         "date title"
         "date company"
